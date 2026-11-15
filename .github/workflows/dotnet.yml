@@ -16,12 +16,14 @@ jobs:
       - name: Set up .NET
         uses: actions/setup-dotnet@v6
         with:
-          dotnet-version: '10.0.x'
+          dotnet-version: |
+            10.0.x
+            11.0.x
       - name: Restore
         run: dotnet restore Fluffy.slnx
       - name: Build
         run: dotnet build Fluffy.slnx --configuration Release --no-restore
       - name: Test
-        run: dotnet test Fluffy.slnx --configuration Release --no-build --no-restore
+        run: dotnet test --solution Fluffy.slnx --configuration Release --no-build --no-restore
       - name: Check formatting and code style
         run: dotnet format Fluffy.slnx --verify-no-changes --severity info --no-restore

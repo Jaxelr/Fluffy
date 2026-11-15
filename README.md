@@ -20,7 +20,7 @@ dotnet run --project example --configuration Release
 results, failed-rule messages, the default error message, and `ApplyRule`.
 
 ```shell
-dotnet test Fluffy.slnx --configuration Release
+dotnet test --solution Fluffy.slnx --configuration Release
 ```
 
 ## Contributing

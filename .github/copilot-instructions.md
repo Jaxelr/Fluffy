@@ -177,7 +177,7 @@ feat: add hat wobble
 
 ## Repository guidance
 
-- Fluffy is a small .NET 10 validation library with no external dependencies.
+- Fluffy is a small .NET 10 and .NET 11 validation library with no external dependencies.
 - `src` contains the library; `example` contains the console sample;
   `tests` contains the xUnit tests.
 - `Fluffy.slnx` includes all three projects and the Solution Items folder.
@@ -195,7 +195,7 @@ feat: add hat wobble
 ```shell
 dotnet restore Fluffy.slnx
 dotnet build Fluffy.slnx --configuration Release --no-restore
-dotnet test Fluffy.slnx --configuration Release --no-build --no-restore
+dotnet test --solution Fluffy.slnx --configuration Release --no-build --no-restore
 dotnet format Fluffy.slnx --verify-no-changes --severity info --no-restore
 dotnet run --project example --configuration Release --no-build
 ```
