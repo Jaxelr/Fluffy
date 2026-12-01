@@ -178,6 +178,8 @@ feat: add hat wobble
 ## Repository guidance
 
 - Fluffy is a small .NET 10 and .NET 11 validation library with no external dependencies.
+- Manage NuGet package versions in `Directory.Packages.props`; omit versions from
+  project `PackageReference` items. `NuGet.Config` limits package sources to nuget.org.
 - `src` contains the library; `example` contains the console sample;
   `tests` contains the xUnit tests.
 - `Fluffy.slnx` includes all three projects and the Solution Items folder.
