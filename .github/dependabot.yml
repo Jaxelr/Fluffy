@@ -1,7 +1,7 @@
 version: 2
 updates:
   - package-ecosystem: "nuget"
-    directory: "/tests"
+    directories: ["/src", "/tests"]
     schedule:
       interval: "monthly"
   - package-ecosystem: "github-actions"
